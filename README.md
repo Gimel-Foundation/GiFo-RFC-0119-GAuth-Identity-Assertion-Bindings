@@ -4,8 +4,7 @@ GAuth Identity Assertion Bindings
 
 New Request for Comments of Gimel Foundation (GiFo RFC) - GAuth Identity Assertion Bindings
 
-Abstract of RFC: This RFC normatively defines the field-level projection from upstream identity assertions
-- SAML 2.0 Assertion, OIDC ID Token, W3C Verifiable Presentation / Verifiable Credential
+Abstract of RFC: This RFC normatively defines the field-level projection from upstream identity assertions - SAML 2.0 Assertion, OIDC ID Token, W3C Verifiable Presentation / Verifiable Credential
 (including the EUDI-Wallet ARF v1.4 / v1.5 sub-profile and the SD-JWT VC + Key-Binding
 JWT presentation form) - onto the GAuth synthetic identity-assertion envelope
 consumed by Gimel Foundation services downstream. The envelope shape itself is

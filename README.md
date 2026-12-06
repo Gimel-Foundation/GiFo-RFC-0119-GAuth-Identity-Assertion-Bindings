@@ -1,4 +1,4 @@
-# GiFo-RFC-0119 (V0.6)
+# GiFo-RFC-0119 (V0.7)
 
 GAuth Identity Assertion Bindings
 

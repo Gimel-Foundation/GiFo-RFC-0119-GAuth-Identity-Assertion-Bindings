@@ -28,7 +28,7 @@ envelope shape alone;
 symmetric but not value-equivalent across protocol families even when the
 underlying key material is identical, because §5.7a mTLS hashes the
 certificate as presented in the TLS handshake while §4.7.3 X.509 hashes the
-certificate carried in SAML <KeyInfo> and the two routinely dijer under cross-
+certificate carried in SAML <KeyInfo> and the two routinely differ under cross-
 signing, mid-validity re-issuance, or chain re-composition - cross-family
 comparisons MUST discriminate via
 principal_evidence.holder_of_key_binding_type.
@@ -46,4 +46,4 @@ GiFo RFC 0080 Legal Provisions for the Gimel Foundation
 
 GiFo RFC 0090 Legal Provisions Related to Gimel Foundation Documents
 
-GiFo RCC 0100 Rights Contributors Provide to the Gimel Foundation
+GiFo RFC 0100 Rights Contributors Provide to the Gimel Foundation

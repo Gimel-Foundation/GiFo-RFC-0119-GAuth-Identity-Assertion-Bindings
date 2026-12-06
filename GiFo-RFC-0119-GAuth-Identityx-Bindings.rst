@@ -1,14 +1,15 @@
-==========================================
+==================================================
 GiFo-RFC 0119 — GAuth Identity Assertion Bindings
-=================================================
+==================================================
 
 :Organization: Gimel Foundation gGmbH i.G.
 :Authors: G. Wehberg, P. Baran and the Architecture Working Group of Gimel Foundation
 :GiFo-Request for Comments: 0119
-:Obsoletes: —
+:Obsoletes: 0.6 (27 May 2026)
 :Category: Standards Track
-:Date: 27 May 2026
-:Version: 0.6 (Working Draft – Under Vendor Review)
+:Date: 06 December 2026
+:Version: 0.7 (Working Draft – Under Vendor Review)
+
 
 Abstract
 ========
